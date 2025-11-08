@@ -1,0 +1,5 @@
+{
+  "name": "Image Colorizer AI",
+  "description": "A web application that uses AI to colorize black and white images. Users can upload a monochrome photo, and the Gemini API will generate a full-color version.",
+  "requestFramePermissions": []
+}
